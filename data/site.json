@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:53:49.268Z",
+  "updatedAt": "2026-12-07T14:54:27.585Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "",
@@ -22,6 +22,31 @@
     "whosAmungUsColor": "e74c3cffffff"
   },
   "sponsorAds": [
+    {
+      "id": "ad_1796655266578_nyel6d",
+      "adType": "adskeeper",
+      "title": "AdsKeeper Native Widget #2134192",
+      "sponsorName": "AdsKeeper",
+      "description": "Native content recommendations served by adskeeper.com.",
+      "ctaText": "Sponsored",
+      "targetUrl": "https://www.adskeeper.com",
+      "imageUrl": "",
+      "adskeeperSiteId": "1122864",
+      "adskeeperWidgetId": "2134192",
+      "adskeeperScriptUrl": "https://jsc.adskeeper.com/site/1122864.js",
+      "adsterraFormat": "banner",
+      "adsterraKey": "",
+      "adsterraScriptUrl": "",
+      "adsterraWidth": 300,
+      "adsterraHeight": 250,
+      "placement": "story_inline_2",
+      "pageTarget": "story_only",
+      "status": "active",
+      "priority": 50,
+      "createdBy": "",
+      "createdAtMs": 1796655266578,
+      "updatedAtMs": 1796655266578
+    },
     {
       "id": "ad_1796655228213_i8shz0",
       "adType": "adskeeper",
