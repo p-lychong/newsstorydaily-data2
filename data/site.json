@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:57:21.282Z",
+  "updatedAt": "2026-12-07T14:57:29.320Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "",
@@ -14,7 +14,8 @@
       2631,
       2639,
       2629,
-      2627
+      2627,
+      2625
     ],
     "customCategories": [],
     "whosAmungUsEnabled": true,
