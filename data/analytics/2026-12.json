@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T10:24:13.980Z",
+  "updatedAt": "2026-12-07T10:34:25.752Z",
   "days": {
     "2026-12-07": {
       "__page__:/": {
@@ -11,6 +11,15 @@
           "uniqueVisitors": 1,
           "referrers": {
             "aistudio.google.com": 2
+          }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
           }
         }
       }
