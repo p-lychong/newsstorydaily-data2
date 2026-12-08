@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T19:01:05.220Z",
+  "updatedAt": "2026-12-08T01:24:13.494Z",
   "days": {
     "2026-12-07": {
       "__page__:/": {
@@ -34,11 +34,28 @@
           }
         }
       }
+    },
+    "2026-12-08": {
+      "my-father-s-62-000-medical-bill-and-the-six-words-that-saved-his-692774669": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      }
     }
   },
   "dayTotals": {
     "2026-12-07": {
       "humanUniqueVisitors": 6,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-08": {
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
