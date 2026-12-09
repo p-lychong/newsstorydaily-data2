@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T09:43:29.264Z",
+  "updatedAt": "2026-12-09T12:46:37.176Z",
   "days": {
     "2026-12-07": {
       "__page__:/": {
@@ -71,12 +71,12 @@
           }
         },
         "direct": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
-            "(direct)": 2
+            "(direct)": 3
           }
         }
       }
@@ -92,7 +92,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
