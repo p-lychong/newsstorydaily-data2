@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:57:36.347Z",
+  "updatedAt": "2026-12-11T02:41:06.395Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "",
@@ -16,11 +16,12 @@
       2629,
       2627,
       2625,
-      2623
+      2623,
+      96
     ],
     "customCategories": [],
     "whosAmungUsEnabled": true,
-    "whosAmungUsSiteKey": "wtdaily2026",
+    "whosAmungUsSiteKey": "newsstory26",
     "whosAmungUsStyle": "dynamic",
     "whosAmungUsColor": "e74c3cffffff"
   },
